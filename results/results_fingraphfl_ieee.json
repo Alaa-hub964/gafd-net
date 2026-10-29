@@ -1,0 +1,1 @@
+{"ieee": [{"auc": 0.7904}, {"auc": 0.8351}, {"auc": 0.8529}, {"auc": 0.8259}, {"auc": 0.8314}, {"auc": 0.8356}, {"auc": 0.8376}, {"auc": 0.8406}, {"auc": 0.8365}, {"auc": 0.8344}], "note": "per-seed AUC copied from the run log; AP/F1/FPR means were 0.4026, 0.2876, 0.0922"}
