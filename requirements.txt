@@ -1,0 +1,9 @@
+# GAFD-Net: packages used in the paper (Google Colab, NVIDIA T4 GPU)
+# Only the versions reported in the paper are pinned.
+# Install a PyTorch build that matches your CUDA version first (https://pytorch.org).
+torch==2.11.*
+torch_geometric==2.8.1
+numpy
+pandas
+scikit-learn
+scipy
